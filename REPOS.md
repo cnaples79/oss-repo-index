@@ -3,8 +3,8 @@
 This file lists all cloned open source repositories in the GitHub-OSS working directory.
 It is intended to be read by AI agents (Claude, Codex, etc.) to understand which repos are available for contribution work.
 
-**Total repos:** 256
-**Last updated:** 2026-06-20
+**Total repos:** 257
+**Last updated:** 2026-07-15
 
 ## Repository List
 
@@ -254,6 +254,7 @@ It is intended to be read by AI agents (Claude, Codex, etc.) to understand which
 | 242 | vscode-mypy |
 | 243 | vscode-python |
 | 244 | vscode-swift |
+| 257 | yasbd-lib |
 | 245 | weaver |
 | 246 | web-csv-toolbox |
 | 247 | webcrypto.dart |
